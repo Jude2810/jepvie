@@ -1,0 +1,13 @@
+{
+  "name": "jep-vie-supermarket",
+  "version": "1.0.0",
+  "description": "Site web du supermarché JEP-VIE",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": ["supermarché", "JEP-VIE"],
+  "author": "",
+  "license": "ISC"
+}

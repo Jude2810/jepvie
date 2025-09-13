@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEP-VIE - Votre Supermarché de Confiance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html">
+                        <h1>JEP-VIE</h1>
+                        <span>Supermarché</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                    <li><a href="#produits" class="nav-link">Nos Produits</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Bienvenue chez JEP-VIE</h1>
+                <p>Votre supermarché de confiance pour tous vos besoins quotidiens</p>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Ouvert 7j/7</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-leaf"></i>
+                        <span>Produits frais</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-tags"></i>
+                        <span>Prix compétitifs</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="scrollToSection('produits')">Découvrir nos produits</button>
+            </div>
+            <div class="hero-image">
+                <img src="Images/Image_resultat.webp" alt="Supermarché JEP-VIE">
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Produits -->
+    <section id="produits" class="products">
+        <div class="container">
+            <h2>Nos Catégories de Produits</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="goToCategory('hygienes')">
+                    <div class="product-icon">
+                        <i class="fas fa-soap logo"></i>
+                    </div>
+                    <h3>Hygiènes et Santés</h3>
+                    <p>Tout pour prendre soin de vous au quotidien.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="goToCategory('boissons')">
+                    <div class="product-icon">
+                        <i class="fas fa-wine-bottle logo"></i>
+                    </div>
+                    <h3>Boissons</h3>
+                    <p>Des boissons fraîches et variées pour tous les goûts.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="goToCategory('epicerie')">
+                    <div class="product-icon">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <h3>Épicerie & Alimentations</h3>
+                    <p>Tous vos produits du quotidien et produits de longue conservation</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="product-card" onclick="goToCategory('parfums')">
+                    <div class="product-icon">
+                        <i class="fas fa-spray-can-sparkles logo"></i>
+                    </div>
+                    <h3>Parfums et Cosmetiques</h3>
+                    <p>Découvrez nos parfums et soins pour vous sublimer.<br>Des produits de beauté sélectionnés avec soin.</p>
+                    <div class="card-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Nos Services</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Paiement flexible</h3>
+                    <p>Espèces, cartes bancaires, chèques acceptés</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-parking"></i>
+                    <h3>Parking gratuit</h3>
+                    <p>Stationnement gratuit pour tous nos clients</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>Service client</h3>
+                    <p>Une équipe à votre écoute pour vous conseiller</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horaires -->
+    <section class="hours">
+        <div class="container">
+            <h2>Nos Horaires d'Ouverture</h2>
+            <div class="hours-grid">
+                <div class="hours-item">
+                    <span class="day">Lundi - Samedi</span>
+                    <span class="time">8h00 - 23h00</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Dimanche</span>
+                    <span class="time">13h00 - 23h00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Nous Contacter</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>Kouhounou en face<br> du Stade GMK</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p><a href="https://wa.me/2290195794433" target="_blank" class="whatsapp-link">+229 01 95 79 44 33</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:contact@jep-vie.com" class="email-link">contact@jep-vie.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>JEP-VIE <br> Supermarché</h3>
+                    <p>Votre supermarché de confiance de toujours <i class="fas fa-smile"></i></p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Nos Produits</h4>
+                    <ul>
+                        <li><a href="hygienes.html">Hygiènes et Santés</a></li>
+                        <li><a href="boissons.html">Boissons</a></li>
+                        <li><a href="epicerie.html">Épicerie et Alimentations</a></li>
+                        <li><a href="parfums.html">Parfums et Cosmetiques</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 JEP-VIE Supermarché. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
